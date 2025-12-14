@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: rideshare
+
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: rideshare
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework.security: INFO
